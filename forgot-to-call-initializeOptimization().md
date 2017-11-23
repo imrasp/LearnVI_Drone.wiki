@@ -8,7 +8,7 @@ virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, m
 Track lost soon after initialisation, reseting...
 
 ```
-
+https://github.com/raulmur/ORB_SLAM2/issues/211 
 
 ```
 3931 :: 80 :: vimuData size : 10                                                                                                                                                                           [30/1934]
