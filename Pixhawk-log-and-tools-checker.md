@@ -5,7 +5,7 @@
 
 **Parameter checker**
 
-Sensors Test, GPIO Test, High Resolution Timer (HRT) Tests, PPM Receiver Input Test, Servo Test, Tone Test, LED Test, and Float Test over nsh (Unable to use in PX4)
+1. Sensors Test, GPIO Test, High Resolution Timer (HRT) Tests, PPM Receiver Input Test, Servo Test, Tone Test, LED Test, and Float Test over nsh (Unable to use in PX4)
 https://pixhawk.org/firmware/apps/tests
 
 **Problem & Solution**
