@@ -3,7 +3,7 @@
 1. Flight Review (PX4) - https://review.px4.io/
 2. MAVGCL - https://github.com/ecmnet/MAVGCL
 3. pyulog - https://github.com/PX4/pyulog 
-⋅⋅⋅load all/each data to csv files
+load all/each data to csv files
 
 **Parameter checker**
 
