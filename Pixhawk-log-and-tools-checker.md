@@ -10,7 +10,7 @@ https://pixhawk.org/firmware/apps/tests
 
 **Problem & Solution**
 
-[Warning] Low Avoinics Voltage 
+[Warning] Low Avoinics Voltage
 http://discuss.px4.io/t/avionics-power-low/4218
 low avoinics voltage output problem causes all kinds of problems in flight performance. This message cause from the 5V supply to the Pixhawk is dropping below a certain threshold.
 
