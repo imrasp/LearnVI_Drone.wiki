@@ -1,12 +1,18 @@
 **Log Analyzer**
+
 Flight Review (PX4) - https://review.px4.io/
 MAVGCL - https://github.com/ecmnet/MAVGCL
 
-**Parameter checker **
+**Parameter checker**
+
 Sensors Test, GPIO Test, High Resolution Timer (HRT) Tests, PPM Receiver Input Test, Servo Test, Tone Test, LED Test, and Float Test over nsh (Unable to use in PX4)
 https://pixhawk.org/firmware/apps/tests
 
 **Problem & Solution**
+
 [Warning] Low Avoinics Voltage 
 http://discuss.px4.io/t/avionics-power-low/4218
 low avoinics voltage output problem causes all kinds of problems in flight performance. This message cause from the 5V supply to the Pixhawk is dropping below a certain threshold.
+
+How-to guide: Pixhawk with 6S batteries (> 4S)
+https://pixhawk.org/users/tutorials/pixhawk_6s_mod
