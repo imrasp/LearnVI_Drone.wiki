@@ -22,3 +22,5 @@ https://pixhawk.org/users/tutorials/pixhawk_6s_mod
 **Details to read log**
 
 * gyroscope n magnetometer is fused together for orientation which stabilizes the quad... If it is stable then roll n pitch value should be good then yaw is definitly good.
+
+* Firmware version - https://github.com/PX4/Firmware/releases
