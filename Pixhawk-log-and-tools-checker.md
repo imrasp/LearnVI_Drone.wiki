@@ -10,13 +10,13 @@ https://pixhawk.org/firmware/apps/tests
 
 **Problem & Solution**
 
-[Warning] Low Avoinics Voltage
+1. [Warning] Low Avoinics Voltage
 http://discuss.px4.io/t/avionics-power-low/4218
 low avoinics voltage output problem causes all kinds of problems in flight performance. This message cause from the 5V supply to the Pixhawk is dropping below a certain threshold.
 
-How-to guide: Pixhawk with 6S batteries (> 4S)
+2. How-to guide: Pixhawk with 6S batteries (> 4S)
 https://pixhawk.org/users/tutorials/pixhawk_6s_mod
 
 **Details to read log**
 
-gyroscope n magnetometer is fused together for orientation which stabilizes the quad... If it is stable then roll n pitch value should be good then yaw is definitly good.
+* gyroscope n magnetometer is fused together for orientation which stabilizes the quad... If it is stable then roll n pitch value should be good then yaw is definitly good.
