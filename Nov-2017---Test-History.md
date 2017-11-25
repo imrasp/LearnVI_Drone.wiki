@@ -17,6 +17,7 @@ During RTL drone spinning and sliding out while trying to come to launch positio
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/HqYXTsC32bc/0.jpg)](https://youtu.be/HqYXTsC32bc "Drone Test : 25 November 2017 : 7:40 AM
 ")
+
 **Logs** 
 
 https://review.px4.io/plot_app?log=327bc79d-3c36-4102-925b-6e19cd98f603
