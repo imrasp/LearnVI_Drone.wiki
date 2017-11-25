@@ -48,3 +48,31 @@ start arming during kill switch, the disable kill switch result to flip  > then 
 * Pixhawk 2.4.8 #2 (thesis's pixhawk)
 * GPS module #3 (thesis's gps)
 * Thesis's Drone
+
+**25 November 2017 : ... PM**
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/.../0.jpg)](https://youtu.be/... "Drone Test : 25 November 2017 : ... PM
+")
+
+**Logs** 
+
+...
+
+
+**mission route**
+
+arm
+
+sleep 60
+
+disarm
+
+
+**Result**
+ 
+...
+
+**Hardware**
+* Pixhawk 2.4.8 #2 (thesis's pixhawk)
+* GPS module #4
+* Thesis's Drone
