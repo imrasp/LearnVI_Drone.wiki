@@ -13,6 +13,8 @@ During RTL drone spinning and sliding out while trying to come to launch positio
 * GPS module #4 (thesis's gps)
 * Matt's Drone
 
+***
+
 **25 November 2017 : 7:40 AM**
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/HqYXTsC32bc/0.jpg)](https://youtu.be/HqYXTsC32bc "Drone Test : 25 November 2017 : 7:40 AM
