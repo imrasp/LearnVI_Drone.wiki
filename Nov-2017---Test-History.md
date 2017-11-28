@@ -56,7 +56,7 @@ start arming during kill switch, the disable kill switch result to flip  > then 
 **Logs** 
 
 https://review.px4.io/plot_app?log=f2ae82e2-6208-4af5-b916-7bc47a741a44
-https://sencond_log
+https://review.px4.io/plot_app?log=e80dec75-c07b-48a0-9d87-ca7bafa21a5e
 
 **Result**
 
