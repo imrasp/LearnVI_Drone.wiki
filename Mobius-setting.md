@@ -11,3 +11,5 @@ Mobius 'Lens A' 'Lens B' 'Lens C' and 'Lens C2' Compared
 * ○ Steady Red - Camera is in Photo Mode or Playback Mode (if an A/V cable is connected) and is on standby.
 * ☼ One Red flash - The camera has taken a picture.
 * ○ Steady Green - The battery is charging
+
+REF: http://www.mytempfiles.info/mobius/MobiusManual.pdf
