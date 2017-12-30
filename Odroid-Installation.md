@@ -1,4 +1,5 @@
 **Copying an image to the SD Card in Linux (command line)**
+
 Please note that the use of the "dd" tool can overwrite any partition of your machine. If you specify the wrong device in the instructions below you could delete your primary Linux partition. Please be careful.
 
 Download a zipped image from this link or other mirrors
