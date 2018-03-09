@@ -32,3 +32,9 @@ topics:      /cam0/image_raw   574 msgs    : sensor_msgs/Image
 * [DroneCore](https://docs.dronecore.io/en/) - DroneCore is a MAVLink Library for the PX4 flight stack, with APIs for C++, Python, Android, and iOS 
 
 ## [April Robotics Toolkit](https://april.eecs.umich.edu/software/java.html)
+
+```
+sudo service ntp stop
+sudo ntpdate -s time.nist.gov
+sudo service ntp start
+```
