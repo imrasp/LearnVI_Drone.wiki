@@ -33,6 +33,19 @@ topics:      /cam0/image_raw   574 msgs    : sensor_msgs/Image
 
 ## [April Robotics Toolkit](https://april.eecs.umich.edu/software/java.html)
 
+## [Kalibr Calibration Tools](https://github.com/ethz-asl/kalibr/wiki/installation)
+```
+source ~/kalibr_workspace/devel/setup.bash
+```
+run camera-imu calibration using april grid
+```
+kalibr_calibrate_imu_camera --target april_6x6.yaml --cam camchain.yaml --imu imu_adis16448.yaml --bag kalibr.bag --bag-from-to 5 45 --dont-show-report
+```
+run camera-imu calibration using checkerboard
+```
+kalibr_calibrate_imu_camera --target checkerboard_7x6.yaml --cam camchain.yaml --imu imu_adis16448.yaml --bag kalibr.bag --bag-from-to 5 55 --dont-show-report
+```
+## Fix time syncronization on linux
 ```
 sudo service ntp stop
 sudo ntpdate -s time.nist.gov
