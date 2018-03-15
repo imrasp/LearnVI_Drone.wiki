@@ -51,3 +51,7 @@ sudo service ntp stop
 sudo ntpdate -s time.nist.gov
 sudo service ntp start
 ```
+sync time from ground station
+```
+sudo ntpdate 10.42.0.26
+```
