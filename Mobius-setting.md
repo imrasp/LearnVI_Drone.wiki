@@ -1,4 +1,4 @@
-#Mobius Configuration
+# Mobius Configuration
 ## Download
 ```
 https://www.mobius-actioncam.com/downloads-info/
